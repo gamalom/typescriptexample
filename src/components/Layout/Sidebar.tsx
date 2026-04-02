@@ -1,6 +1,6 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { X, Home, BookOpen, Code, Brain, CheckSquare } from "lucide-react";
+import { X, Home, BookOpen, Code, Brain } from "lucide-react";
 import { useProgress } from "../../context/ProgressContext";
 import ProgressBar from "../Common/ProgressBar";
 

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { ArrowLeft, ArrowRight, CheckSquare } from "lucide-react";
 import { QuizDifficulty, QuizResult } from "../types";
@@ -42,7 +42,6 @@ const QuizPage: React.FC = () => {
     previousQuestion,
     submitQuiz,
     resetQuiz,
-    progress,
   } = useQuiz(questions, (difficulty as QuizDifficulty) || "easy");
 
   // If no difficulty selected, show quiz home

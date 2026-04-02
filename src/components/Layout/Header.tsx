@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { Menu, X, Moon, Sun, Code2 } from "lucide-react";
+import { Menu, Moon, Sun, Code2 } from "lucide-react";
 
 interface HeaderProps {
   toggleSidebar: () => void;
